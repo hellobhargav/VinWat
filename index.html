@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class=" container-fluid sticky-top bg-white">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a href="#" class="navbar-brand">
+                    <strong>VinWat</strong>
+                </a>
+                <button class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse " id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#more" data-bs-toggle="offcanvas" class="nav-link">More</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Offcanvas Starts Here -->
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" id="more" data-bs-backdrop="static">
+        <div class=" offcanvas-header">
+            <h5>Follow for More</h5>
+            <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class=" offcanvas-body">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam assumenda vero aut praesentium
+                accusamus quo, dignissimos tempore totam illum quisquam fugit dolores nam neque eaque excepturi quae
+                exercitationem. Ducimus, fuga.</p>
+        </div>
+    </div>
+    <!-- Offcanvas Ended Here -->
+
+    <section class=" container-fluid p-0">
+        <div class=" carousel slide" id="mainSlider" data-bs-ride="carousel">
+            <div class=" carousel-indicators">
+                <button data-bs-target="#mainSlider" data-bs-slide-to="0" class="active"></button>
+                <button data-bs-target="#mainSlider" data-bs-slide-to="1"></button>
+                <button data-bs-target="#mainSlider" data-bs-slide-to="2"></button>
+            </div>
+            <div class=" carousel-inner">
+                <div class=" carousel-item active">
+                    <div class="banner watch">
+                        <h3>Time is the most precious thing you own</h3>
+                        <p>Discover timepieces crafted for those who value every second.</p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+                <div class=" carousel-item">
+                    <div class="banner women">
+                        <h3>Luxury that speaks before you do</h3>
+                        <p>Explore our exclusive Swiss & premium watch collections</p>
+                        <button>View Collections</button>
+                    </div>
+                </div>
+                <div class=" carousel-item">
+                    <div class="banner vintage">
+                        <h3>A watch for today. An heirloom for tomorrow.</h3>
+                        <p>24 years of trust, authenticity & craftsmanship</p>
+                        <button>Know Our Story</button>
+                    </div>
+                </div>
+            </div>
+            <button data-bs-target="#mainSlider" data-bs-slide="prev" class="carousel-control-prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button data-bs-target="#mainSlider" data-bs-slide="next" class="carousel-control-next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+    <section class=" container p-5">
+        <div class="row">
+            <div class="col-lg-8">
+                <p>It all began in 2002, in a small workshop in Geneva, where our founder Aryan Mehta spent his evenings
+                    restoring vintage timepieces handed down through generations. What started as a passion project soon
+                    became a philosophy — that a watch is not merely an instrument of time, but a companion through
+                    life's most meaningful moments.</p>
+                <p>From that humble workshop, TimeCraft grew into one of India's most respected watch destinations,
+                    curating the finest timepieces from around the world — from Swiss mechanical marvels to cutting-edge
+                    smart watches.
+                    Today, we serve thousands of customers across the country, but our promise remains the same: Every
+                    watch we sell carries a soul.</p>
+            </div>
+            <div class="col-lg-4">
+                <img src="assets/images/story.png" class="w-100" alt="">
+            </div>
+        </div>
+    </section>
+    <section class=" container py-5 text-center">
+        <h2 class="fw-bold"> What We Stand For</h2>
+        <div class="row">
+            <div class="col-md-6 col-xl-3 mb-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h1>🔨</h1>
+                        <h3>Craftsmanship</h3>
+                        <p>Every timepiece we carry is a testament to precision engineering and timeless artistry.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-xl-3 mb-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h1>🤝</h1>
+                        <h3>Trust</h3>
+                        <p>Every watch is authenticity-verified — because your confidence in us is everything.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-xl-3 mb-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h1>🌍</h1>
+                        <h3>Legacy</h3>
+                        <p>We help you choose watches worth passing down to the next generation.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-xl-3 mb-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h1>⭐</h1>
+                        <h3> Customer First</h3>
+                        <p>We stand by you long after the sale — your satisfaction is our reputation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Starts -->
+    <div class="modal fade" id="knowmore" data-bs-backdrop="static">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5>Sample Heading</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="card-img">
+                                        <img src="assets/images/products/Chronos.jfif" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <p class="brand">TimeCraft</p>
+                                    <h5>Chronos Elite Pro</h5>
+                                    <p class="stars">★★★★★ (128)</p>
+                                    <p>₹1,25,000</p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-2">
+                        <p class="text-muted text-center">Login to get 50% off</p>
+                        <form action="">
+
+                            <div class=" form-floating mb-3">
+                                <input type="text" placeholder="" class=" form-control" />
+                                <label for="">Email Address</label>
+                            </div>
+                            <div class=" form-floating mb-3">
+                                <input type="text" placeholder="" class=" form-control" />
+                                <label for="">Password</label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-danger me-3">Close</button>
+                    <button type="submit" class="btn btn-success">Submit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Ended -->
+
+    <section class=" py-5 bg-light text-center products">
+        <div class="container">
+            <h3>Our Collection</h3>
+            <h1 class="fw-bold">Featured Timepieces</h1>
+            <p>Handpicked from the world's finest watchmakers — each piece a story of craftsmanship.</p>
+            <button>All</button>
+            <button>Luxury</button>
+            <button>Sport</button>
+            <button>Classic</button>
+            <button>Smart</button>
+
+            <div class="row mt-5">
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/images/products/Chronos.jfif" alt="">
+                        </div>
+                        <div class="card-body">
+                            <p class="brand">TimeCraft</p>
+                            <h5>Chronos Elite Pro</h5>
+                            <p class="stars">★★★★★ (128)</p>
+                            <p>₹1,25,000</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/images/products/Chronos.jfif" alt="">
+                        </div>
+                        <div class="card-body">
+                            <p class="brand">TimeCraft</p>
+                            <h5>Chronos Elite Pro</h5>
+                            <p class="stars">★★★★★ (128)</p>
+                            <p>₹1,25,000</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/images/products/Chronos.jfif" alt="">
+                        </div>
+                        <div class="card-body">
+                            <p class="brand">TimeCraft</p>
+                            <h5>Chronos Elite Pro</h5>
+                            <p class="stars">★★★★★ (128)</p>
+                            <p>₹1,25,000</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/images/products/Chronos.jfif" alt="">
+                        </div>
+                        <div class="card-body">
+                            <p class="brand">TimeCraft</p>
+                            <h5>Chronos Elite Pro</h5>
+                            <p class="stars">★★★★★ (128)</p>
+                            <p>₹1,25,000</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/images/products/Chronos.jfif" alt="">
+                        </div>
+                        <div class="card-body">
+                            <p class="brand">TimeCraft</p>
+                            <h5>Chronos Elite Pro</h5>
+                            <p class="stars">★★★★★ (128)</p>
+                            <p>₹1,25,000</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/images/products/Chronos.jfif" alt="">
+                        </div>
+                        <div class="card-body">
+                            <p class="brand">TimeCraft</p>
+                            <h5>Chronos Elite Pro</h5>
+                            <p class="stars">★★★★★ (128)</p>
+                            <p>₹1,25,000</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/images/products/Chronos.jfif" alt="">
+                        </div>
+                        <div class="card-body">
+                            <p class="brand">TimeCraft</p>
+                            <h5>Chronos Elite Pro</h5>
+                            <p class="stars">★★★★★ (128)</p>
+                            <p>₹1,25,000</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/images/products/Chronos.jfif" alt="">
+                        </div>
+                        <div class="card-body">
+                            <p class="brand">TimeCraft</p>
+                            <h5>Chronos Elite Pro</h5>
+                            <p class="stars">★★★★★ (128)</p>
+                            <p>₹1,25,000</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer>
+
+        <!-- Top Strip: USPs -->
+        <div class="footer-top-strip">
+            <div class="container">
+                <div
+                    class="d-flex flex-wrap justify-content-center justify-content-md-between align-items-center gap-3">
+                    <div class="strip-item">
+                        <i class="bi bi-truck"></i>
+                        <span>Free Shipping Above ₹5,000</span>
+                    </div>
+                    <div class="strip-divider d-none d-md-block"></div>
+                    <div class="strip-item">
+                        <i class="bi bi-shield-check"></i>
+                        <span>2 Year Warranty</span>
+                    </div>
+                    <div class="strip-divider d-none d-md-block"></div>
+                    <div class="strip-item">
+                        <i class="bi bi-arrow-counterclockwise"></i>
+                        <span>30 Day Easy Returns</span>
+                    </div>
+                    <div class="strip-divider d-none d-md-block"></div>
+                    <div class="strip-item">
+                        <i class="bi bi-patch-check"></i>
+                        <span>100% Authentic Watches</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Body -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="row g-5">
+
+                    <!-- Col 1: Brand -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <a href="#" class="footer-logo">Time<span>Craft</span></a>
+                        <p class="footer-tagline">Where Time Meets Elegance</p>
+                        <p class="footer-about">For over two decades, TimeCraft has been India's most trusted
+                            destination for authentic, curated timepieces — from Swiss luxury to everyday precision.</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-pinterest"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Col 2: Quick Links -->
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <p class="footer-heading">Quick Links</p>
+                        <div class="footer-heading-line"></div>
+                        <ul class="footer-links">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Shop</a></li>
+                            <li><a href="#">Collections</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 3: Customer Care -->
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <p class="footer-heading">Customer Care</p>
+                        <div class="footer-heading-line"></div>
+                        <ul class="footer-links">
+                            <li><a href="#">My Account</a></li>
+                            <li><a href="#">Track Order</a></li>
+                            <li><a href="#">Returns & Exchange</a></li>
+                            <li><a href="#">Warranty Policy</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Service Centre</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 4: Contact Info -->
+                    <div class="col-12 col-md-6 col-lg-2">
+                        <p class="footer-heading">Contact Us</p>
+                        <div class="footer-heading-line"></div>
+                        <div class="contact-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <p>42, Jubilee Hills,<br>Hyderabad – 500033,<br>Telangana, India</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <p><a href="tel:+914023456789">+91 40 2345 6789</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <p><a href="mailto:hello@timecraft.in">hello@timecraft.in</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="bi bi-clock-fill"></i>
+                            <p>Mon – Sat: 10am – 8pm<br>Sunday: 11am – 6pm</p>
+                        </div>
+                    </div>
+
+                    <!-- Col 5: Newsletter -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <p class="footer-heading">Newsletter</p>
+                        <div class="footer-heading-line"></div>
+                        <p class="newsletter-text">Subscribe to receive exclusive offers, new arrivals, and stories from
+                            the world of fine watchmaking.</p>
+                        <div class="newsletter-form">
+                            <input type="email" placeholder="Your email address">
+                            <button type="button">Subscribe</button>
+                        </div>
+                        <p class="newsletter-note">🔒 We respect your privacy. No spam, ever.</p>
+
+                        <div class="payment-icons">
+                            <span class="pay-badge">Visa</span>
+                            <span class="pay-badge">Mastercard</span>
+                            <span class="pay-badge">UPI</span>
+                            <span class="pay-badge">EMI</span>
+                            <span class="pay-badge">COD</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div
+                    class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-2">
+                    <p>© 2026 TimeCraft. All rights reserved. Crafted with precision in India.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Use</a>
+                        <a href="#">Sitemap</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>
